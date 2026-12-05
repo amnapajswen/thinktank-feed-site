@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:30",
+  "generated_at": "2026-12-06T07:30",
   "mode": "live",
   "primary_report_count": 108,
   "secondary_report_count": 12,
@@ -13,7 +13,7 @@
       "status": "disabled",
       "report_count": 0,
       "message": "ライブ収集の対象外です。",
-      "fetched_at": "2026-12-05T09:30:14.674286"
+      "fetched_at": "2026-12-05T22:30:14.910668"
     },
     {
       "slug": "murc_analysis",
@@ -22,7 +22,7 @@
       "status": "ok",
       "report_count": 10,
       "message": "10件を抽出",
-      "fetched_at": "2026-12-05T09:30:06.094394"
+      "fetched_at": "2026-12-05T22:30:06.393159"
     },
     {
       "slug": "nri_column",
@@ -31,7 +31,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:10.749835"
+      "fetched_at": "2026-12-05T22:30:10.952529"
     },
     {
       "slug": "the_diplomat",
@@ -40,7 +40,7 @@
       "status": "disabled",
       "report_count": 0,
       "message": "ライブ収集の対象外です。",
-      "fetched_at": "2026-12-05T09:30:14.674267"
+      "fetched_at": "2026-12-05T22:30:14.910649"
     },
     {
       "slug": "mizuho_rt",
@@ -49,7 +49,7 @@
       "status": "blocked",
       "report_count": 0,
       "message": "手動シードが未登録です。",
-      "fetched_at": "2026-12-05T09:30:09.165645"
+      "fetched_at": "2026-12-05T22:30:09.563034"
     },
     {
       "slug": "mizuho_industry",
@@ -58,7 +58,7 @@
       "status": "blocked",
       "report_count": 0,
       "message": "手動シードが未登録です。",
-      "fetched_at": "2026-12-05T09:30:09.165716"
+      "fetched_at": "2026-12-05T22:30:09.563117"
     },
     {
       "slug": "nli",
@@ -67,7 +67,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:09.165464"
+      "fetched_at": "2026-12-05T22:30:09.562636"
     },
     {
       "slug": "smd_am_daily",
@@ -76,7 +76,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:13.932050"
+      "fetched_at": "2026-12-05T22:30:14.182751"
     },
     {
       "slug": "murc",
@@ -85,7 +85,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:04.171800"
+      "fetched_at": "2026-12-05T22:30:04.461532"
     },
     {
       "slug": "itochu_research",
@@ -94,7 +94,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:14.674238"
+      "fetched_at": "2026-12-05T22:30:14.910620"
     },
     {
       "slug": "dir",
@@ -103,7 +103,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:09.484002"
+      "fetched_at": "2026-12-05T22:30:09.839100"
     },
     {
       "slug": "dbj",
@@ -112,7 +112,7 @@
       "status": "needs_tuning",
       "report_count": 2,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-05T09:30:13.476836"
+      "fetched_at": "2026-12-05T22:30:13.735612"
     },
     {
       "slug": "jri",
@@ -121,7 +121,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:09.884670"
+      "fetched_at": "2026-12-05T22:30:10.221388"
     },
     {
       "slug": "dlri",
@@ -130,7 +130,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:12.891078"
+      "fetched_at": "2026-12-05T22:30:13.159925"
     },
     {
       "slug": "nri",
@@ -139,7 +139,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-05T09:30:10.497043"
+      "fetched_at": "2026-12-05T22:30:10.750487"
     }
   ]
 }

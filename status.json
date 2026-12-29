@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:30",
+  "generated_at": "2026-12-30T07:30",
   "mode": "live",
   "primary_report_count": 108,
   "secondary_report_count": 12,
@@ -13,7 +13,7 @@
       "status": "disabled",
       "report_count": 0,
       "message": "ライブ収集の対象外です。",
-      "fetched_at": "2026-12-29T09:30:08.337067"
+      "fetched_at": "2026-12-29T22:30:06.326123"
     },
     {
       "slug": "murc_analysis",
@@ -22,7 +22,7 @@
       "status": "needs_tuning",
       "report_count": 10,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-29T09:30:02.023459"
+      "fetched_at": "2026-12-29T22:30:02.167738"
     },
     {
       "slug": "nri_column",
@@ -31,7 +31,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T09:30:04.114327"
+      "fetched_at": "2026-12-29T22:30:04.519736"
     },
     {
       "slug": "the_diplomat",
@@ -40,7 +40,7 @@
       "status": "disabled",
       "report_count": 0,
       "message": "ライブ収集の対象外です。",
-      "fetched_at": "2026-12-29T09:30:08.337048"
+      "fetched_at": "2026-12-29T22:30:06.326100"
     },
     {
       "slug": "mizuho_rt",
@@ -49,7 +49,7 @@
       "status": "blocked",
       "report_count": 0,
       "message": "手動シードが未登録です。",
-      "fetched_at": "2026-12-29T09:30:02.680754"
+      "fetched_at": "2026-12-29T22:30:02.909304"
     },
     {
       "slug": "mizuho_industry",
@@ -58,7 +58,7 @@
       "status": "blocked",
       "report_count": 0,
       "message": "手動シードが未登録です。",
-      "fetched_at": "2026-12-29T09:30:02.680825"
+      "fetched_at": "2026-12-29T22:30:02.909374"
     },
     {
       "slug": "nli",
@@ -67,7 +67,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T09:30:02.680568"
+      "fetched_at": "2026-12-29T22:30:02.909111"
     },
     {
       "slug": "smd_am_daily",
@@ -76,7 +76,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T09:30:07.549733"
+      "fetched_at": "2026-12-29T22:30:05.936362"
     },
     {
       "slug": "murc",
@@ -85,7 +85,7 @@
       "status": "needs_tuning",
       "report_count": 12,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-29T09:30:01.915108"
+      "fetched_at": "2026-12-29T22:30:02.064370"
     },
     {
       "slug": "itochu_research",
@@ -94,7 +94,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T09:30:08.337020"
+      "fetched_at": "2026-12-29T22:30:06.326063"
     },
     {
       "slug": "dir",
@@ -103,7 +103,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T09:30:02.970840"
+      "fetched_at": "2026-12-29T22:30:03.199277"
     },
     {
       "slug": "dbj",
@@ -112,7 +112,7 @@
       "status": "needs_tuning",
       "report_count": 2,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-29T09:30:07.078983"
+      "fetched_at": "2026-12-29T22:30:05.465064"
     },
     {
       "slug": "jri",
@@ -121,16 +121,16 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T09:30:03.398985"
+      "fetched_at": "2026-12-29T22:30:03.627010"
     },
     {
       "slug": "dlri",
       "name": "第一生命経済研究所",
       "lane": "primary",
-      "status": "ok",
+      "status": "stale",
       "report_count": 12,
-      "message": "12件を抽出",
-      "fetched_at": "2026-12-29T09:30:06.408745"
+      "message": "更新に失敗したため前回取得分を表示します。503 Server Error: Service Temporarily Unavailable for url: https://www.dlri.co.jp/api/search_report.jsp?dispflg=1&pageNo=1",
+      "fetched_at": "2026-12-29T22:30:04.827153"
     },
     {
       "slug": "nri",
@@ -139,7 +139,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T09:30:03.908511"
+      "fetched_at": "2026-12-29T22:30:04.321786"
     }
   ]
 }

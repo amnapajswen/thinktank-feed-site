@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:30",
+  "generated_at": "2026-12-31T07:30",
   "mode": "live",
   "primary_report_count": 108,
   "secondary_report_count": 12,
@@ -13,7 +13,7 @@
       "status": "disabled",
       "report_count": 0,
       "message": "ライブ収集の対象外です。",
-      "fetched_at": "2026-12-30T09:30:06.371957"
+      "fetched_at": "2026-12-30T22:30:06.394106"
     },
     {
       "slug": "murc_analysis",
@@ -22,7 +22,7 @@
       "status": "needs_tuning",
       "report_count": 10,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-30T09:30:01.959374"
+      "fetched_at": "2026-12-30T22:30:02.183026"
     },
     {
       "slug": "nri_column",
@@ -31,7 +31,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-30T09:30:04.237263"
+      "fetched_at": "2026-12-30T22:30:04.492441"
     },
     {
       "slug": "the_diplomat",
@@ -40,7 +40,7 @@
       "status": "disabled",
       "report_count": 0,
       "message": "ライブ収集の対象外です。",
-      "fetched_at": "2026-12-30T09:30:06.371939"
+      "fetched_at": "2026-12-30T22:30:06.394090"
     },
     {
       "slug": "mizuho_rt",
@@ -49,7 +49,7 @@
       "status": "blocked",
       "report_count": 0,
       "message": "手動シードが未登録です。",
-      "fetched_at": "2026-12-30T09:30:02.711555"
+      "fetched_at": "2026-12-30T22:30:02.928229"
     },
     {
       "slug": "mizuho_industry",
@@ -58,7 +58,7 @@
       "status": "blocked",
       "report_count": 0,
       "message": "手動シードが未登録です。",
-      "fetched_at": "2026-12-30T09:30:02.711628"
+      "fetched_at": "2026-12-30T22:30:02.928315"
     },
     {
       "slug": "nli",
@@ -67,16 +67,16 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-30T09:30:02.711358"
+      "fetched_at": "2026-12-30T22:30:02.928050"
     },
     {
       "slug": "smd_am_daily",
       "name": "三井住友DSアセットマネジメント 日次レポート",
       "lane": "primary",
-      "status": "ok",
+      "status": "stale",
       "report_count": 12,
-      "message": "12件を抽出",
-      "fetched_at": "2026-12-30T09:30:05.613289"
+      "message": "更新に失敗したため前回取得分を表示します。503 Server Error: Service Unavailable for url: https://www.smd-am.co.jp/market/daily/",
+      "fetched_at": "2026-12-30T22:30:05.554643"
     },
     {
       "slug": "murc",
@@ -85,7 +85,7 @@
       "status": "needs_tuning",
       "report_count": 12,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-30T09:30:01.855647"
+      "fetched_at": "2026-12-30T22:30:02.086668"
     },
     {
       "slug": "itochu_research",
@@ -94,7 +94,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-30T09:30:06.371911"
+      "fetched_at": "2026-12-30T22:30:06.394064"
     },
     {
       "slug": "dir",
@@ -103,7 +103,7 @@
       "status": "stale",
       "report_count": 12,
       "message": "更新に失敗したため前回取得分を表示します。404 Client Error: Not Found for url: https://www.dir.co.jp/feed/research.atom",
-      "fetched_at": "2026-12-30T09:30:03.004678"
+      "fetched_at": "2026-12-30T22:30:03.184189"
     },
     {
       "slug": "dbj",
@@ -112,7 +112,7 @@
       "status": "needs_tuning",
       "report_count": 2,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-30T09:30:05.137127"
+      "fetched_at": "2026-12-30T22:30:05.311985"
     },
     {
       "slug": "jri",
@@ -121,7 +121,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-30T09:30:03.447308"
+      "fetched_at": "2026-12-30T22:30:03.666457"
     },
     {
       "slug": "dlri",
@@ -130,7 +130,7 @@
       "status": "stale",
       "report_count": 12,
       "message": "更新に失敗したため前回取得分を表示します。503 Server Error: Service Temporarily Unavailable for url: https://www.dlri.co.jp/api/search_report.jsp?dispflg=1&pageNo=1",
-      "fetched_at": "2026-12-30T09:30:04.553787"
+      "fetched_at": "2026-12-30T22:30:04.760613"
     },
     {
       "slug": "nri",
@@ -139,7 +139,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-30T09:30:04.030773"
+      "fetched_at": "2026-12-30T22:30:04.268301"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:30",
+  "generated_at": "2026-12-30T18:30",
   "mode": "live",
   "primary_report_count": 108,
   "secondary_report_count": 12,
@@ -13,7 +13,7 @@
       "status": "disabled",
       "report_count": 0,
       "message": "ライブ収集の対象外です。",
-      "fetched_at": "2026-12-29T22:30:06.326123"
+      "fetched_at": "2026-12-30T09:30:06.371957"
     },
     {
       "slug": "murc_analysis",
@@ -22,7 +22,7 @@
       "status": "needs_tuning",
       "report_count": 10,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-29T22:30:02.167738"
+      "fetched_at": "2026-12-30T09:30:01.959374"
     },
     {
       "slug": "nri_column",
@@ -31,7 +31,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T22:30:04.519736"
+      "fetched_at": "2026-12-30T09:30:04.237263"
     },
     {
       "slug": "the_diplomat",
@@ -40,7 +40,7 @@
       "status": "disabled",
       "report_count": 0,
       "message": "ライブ収集の対象外です。",
-      "fetched_at": "2026-12-29T22:30:06.326100"
+      "fetched_at": "2026-12-30T09:30:06.371939"
     },
     {
       "slug": "mizuho_rt",
@@ -49,7 +49,7 @@
       "status": "blocked",
       "report_count": 0,
       "message": "手動シードが未登録です。",
-      "fetched_at": "2026-12-29T22:30:02.909304"
+      "fetched_at": "2026-12-30T09:30:02.711555"
     },
     {
       "slug": "mizuho_industry",
@@ -58,7 +58,7 @@
       "status": "blocked",
       "report_count": 0,
       "message": "手動シードが未登録です。",
-      "fetched_at": "2026-12-29T22:30:02.909374"
+      "fetched_at": "2026-12-30T09:30:02.711628"
     },
     {
       "slug": "nli",
@@ -67,7 +67,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T22:30:02.909111"
+      "fetched_at": "2026-12-30T09:30:02.711358"
     },
     {
       "slug": "smd_am_daily",
@@ -76,7 +76,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T22:30:05.936362"
+      "fetched_at": "2026-12-30T09:30:05.613289"
     },
     {
       "slug": "murc",
@@ -85,7 +85,7 @@
       "status": "needs_tuning",
       "report_count": 12,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-29T22:30:02.064370"
+      "fetched_at": "2026-12-30T09:30:01.855647"
     },
     {
       "slug": "itochu_research",
@@ -94,16 +94,16 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T22:30:06.326063"
+      "fetched_at": "2026-12-30T09:30:06.371911"
     },
     {
       "slug": "dir",
       "name": "大和総研",
       "lane": "primary",
-      "status": "ok",
+      "status": "stale",
       "report_count": 12,
-      "message": "12件を抽出",
-      "fetched_at": "2026-12-29T22:30:03.199277"
+      "message": "更新に失敗したため前回取得分を表示します。404 Client Error: Not Found for url: https://www.dir.co.jp/feed/research.atom",
+      "fetched_at": "2026-12-30T09:30:03.004678"
     },
     {
       "slug": "dbj",
@@ -112,7 +112,7 @@
       "status": "needs_tuning",
       "report_count": 2,
       "message": "一覧ページは取得できたが、日付付きリンクを抽出できませんでした。",
-      "fetched_at": "2026-12-29T22:30:05.465064"
+      "fetched_at": "2026-12-30T09:30:05.137127"
     },
     {
       "slug": "jri",
@@ -121,7 +121,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T22:30:03.627010"
+      "fetched_at": "2026-12-30T09:30:03.447308"
     },
     {
       "slug": "dlri",
@@ -130,7 +130,7 @@
       "status": "stale",
       "report_count": 12,
       "message": "更新に失敗したため前回取得分を表示します。503 Server Error: Service Temporarily Unavailable for url: https://www.dlri.co.jp/api/search_report.jsp?dispflg=1&pageNo=1",
-      "fetched_at": "2026-12-29T22:30:04.827153"
+      "fetched_at": "2026-12-30T09:30:04.553787"
     },
     {
       "slug": "nri",
@@ -139,7 +139,7 @@
       "status": "ok",
       "report_count": 12,
       "message": "12件を抽出",
-      "fetched_at": "2026-12-29T22:30:04.321786"
+      "fetched_at": "2026-12-30T09:30:04.030773"
     }
   ]
 }
